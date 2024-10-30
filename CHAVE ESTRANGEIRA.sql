@@ -14,16 +14,14 @@ CREATE TABLE courses (
 -- Tabela de matricula
 CREATE TABLE enrollments (
     enrollment_id SERIAL PRIMARY KEY,
-    student_id INT,
-    course_id INT,
-    FOREIGN KEY (student_id) REFERENCES students(student_id),
-    FOREIGN KEY (course_id) REFERENCES courses(course_id)
+    student_id INT REFERENCES students(student_id),
+    course_id INT REFERENCES courses(course_id)
 );
 
 INSERT INTO students (name, age)
 VALUES
     ('Zé da Manga', 22),
-	('Zé da Coves', 25);
+    ('Zé da Coves', 25);
 
 SELECT * FROM students;
 
