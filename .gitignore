@@ -1,8 +1,53 @@
-# Cache local do npm/npx (gerado ao rodar comandos, nunca deve ir pro repo)
-npm-cache/
+# ================================================================
+# bd-relacional — o repositório publica APENAS o site (GitHub Pages).
+# Material de aula, provas, notas e originais ficam locais.
+# ================================================================
 
-# Lixo comum de Python / sistema
-__pycache__/
-*.pyc
+# --- Provas, gabaritos e notas (NUNCA publicar) ---
+/provas/
+/notas/
+/Prova/
+/correções/
+/Tabelas de Prova/
+/Entregas/
+/Exercícios/
+GABARITO*
+gabarito*
+*Gabarito*
+
+# --- Originais de aula (mantidos localmente, fora do site) ---
+/_pptx/
+*.pptx
+*.ppt
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.ods
+*.odt
+*.pdf
+*.rar
+*.zip
+
+# --- Notebooks (exceto se explicitamente adicionados) ---
+*.ipynb
+.ipynb_checkpoints/
+
+# --- Ferramentas / sistema ---
+.claude/
+.vscode/
 .DS_Store
 Thumbs.db
+HISTORICO_REMOVIDO.md
+MATRIZ*
+Plano*de*ensino*
+
+# --- Temporários / trabalho interno ---
+.tmp*
+*~
+/_trabalho/
+
+# --- Cache local de npm/npx ---
+npm-cache/
+__pycache__/
+*.pyc
