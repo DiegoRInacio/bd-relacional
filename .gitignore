@@ -1,0 +1,8 @@
+# Cache local do npm/npx (gerado ao rodar comandos, nunca deve ir pro repo)
+npm-cache/
+
+# Lixo comum de Python / sistema
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
