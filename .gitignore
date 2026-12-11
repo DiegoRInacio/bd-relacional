@@ -46,3 +46,8 @@ Plano*de*ensino*
 .tmp*
 *~
 /_trabalho/
+
+# --- Cache local de npm/npx ---
+npm-cache/
+__pycache__/
+*.pyc
